@@ -1,0 +1,80 @@
+{
+  "source_images": 7349,
+  "included_images": 7349,
+  "excluded_images": 0,
+  "unlisted_jpeg_files": 41,
+  "invalid_images": 0,
+  "raw_duplicates": 0,
+  "pixel_duplicates": 0,
+  "class_ids": {
+    "train": [
+      6,
+      21,
+      13,
+      10,
+      23,
+      27,
+      28,
+      5,
+      25,
+      30,
+      34,
+      32,
+      33,
+      11,
+      12,
+      20,
+      29,
+      17,
+      37,
+      7,
+      26,
+      1,
+      36
+    ],
+    "val": [
+      14,
+      19,
+      3,
+      35,
+      31,
+      22,
+      4
+    ],
+    "test": [
+      24,
+      9,
+      15,
+      16,
+      18,
+      2,
+      8
+    ]
+  },
+  "counts": {
+    "train": {
+      "train": 4579
+    },
+    "val": {
+      "gallery": 925,
+      "query": 462
+    },
+    "test": {
+      "gallery": 928,
+      "query": 455
+    }
+  },
+  "near_groups": 55,
+  "near_images": 117,
+  "phash_candidates": 443,
+  "accepted_near_pairs": 67,
+  "changed_roles": 11,
+  "role_rule": "Sorted image_id per class, 1-based positions 3,6,... query; each reviewed near group inherits the earliest image_id role",
+  "exact_hashes": "SHA256 encoded bytes and decoded RGB pixels+size after EXIF transpose",
+  "near_method": "64-bit DCT pHash of original and horizontally reflected image; within-breed candidates at Hamming<=12 visually reviewed before training; top cross-breed candidates rejected as unrelated images. Confirmed near-identical photos and sequences are grouped; no near-duplicate removal.",
+  "near_coverage": "Heuristic detection and visual review; unrecognized similar scenes may remain.",
+  "archive_md5": {
+    "images.tar.gz": "5c4f3ee8e5d25df40f4fd59a7f44e54c",
+    "annotations.tar.gz": "95a8c909bbe2e81eed6a22bccdf3f68f"
+  }
+}
